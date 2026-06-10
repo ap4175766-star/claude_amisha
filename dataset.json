@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Create a JSON object for AWS S3 bucket"
+  },
+  {
+    "task": "Write a Python function to upload file to S3"
+  },
+  {
+    "task": "Create regex for AWS ARN validation"
+  }
+]
